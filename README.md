@@ -77,6 +77,10 @@ This course will cover the following topics in eight learning sessions, with one
 
 ### Week 9: Unit 9 – Course Review and Final Exam
 
+## Course Materials
+
+The complete teaching and study pack is in [`course-materials/`](course-materials/README.md): unit notes with review questions, a 100-question intermediate networking Q&A bank, a combined course summary, a final exam with answer key, and a slide-deck outline. The original request mentioned web programming questions; these materials are aligned to this repository's Communications Networking syllabus.
+
 ## Summary
 
 This course provides a comprehensive introduction to the foundations, protocols, technologies, and real-world applications of modern computer networking. Students develop both conceptual understanding and practical problem-solving skills needed for effective communication system design and network troubleshooting in contemporary computing environments.
